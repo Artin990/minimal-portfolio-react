@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <section id="home" className="flex items-center flex-col gap-5">
       <img
-        src="../../../assets/profile_img.svg"
+        src={`${import.meta.env.BASE_URL}assets/profile_img.svg`}
         alt=""
         className="mt-12 md:mt-7.5 w-[200px] md:w-[240px] rounded-full"
       />

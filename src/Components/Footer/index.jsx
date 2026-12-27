@@ -15,7 +15,7 @@ export default function Footer() {
     <footer className="my-12 mx-[6%] md:mx-[10%] flex flex-col gap-6">
       <div className="flex flex-col md:flex-row justify-between gap-8">
         <div className="flex flex-col gap-3">
-          <img src="../../assets/footer_logo.svg" alt="" className="w-[100px]" />
+          <img src={`${import.meta.env.BASE_URL}assets/footer_logo.svg`} alt="" className="w-[100px]" />
           <p className="text-base max-w-[450px] text-[#d8d8d8]">
             I am a frontend developer from, USA with 10 years of experience in
             companies like Microsoft, Tesla and Apple.
@@ -28,7 +28,7 @@ export default function Footer() {
         >
           <div className="flex items-center gap-5 px-4 py-3 md:px-5 md:py-3.5 rounded-full bg-[#32323B] border-2 border-transparent hover:border-white transition-colors max-md:max-w-[210px]">
             <img
-              src="../../assets/user_icon.svg"
+              src={`${import.meta.env.BASE_URL}assets/user_icon.svg`}
               alt=""
               className="w-[22px] max-md:hidden"
             />

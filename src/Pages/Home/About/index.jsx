@@ -22,7 +22,7 @@ export default function About() {
           About me
         </h1>
         <img
-          src="../../../assets/theme_pattern.svg"
+          src={`${import.meta.env.BASE_URL}assets/theme_pattern.svg`}
           alt=""
           className="w-[100px] md:w-[160px] absolute bottom-0 -right-10 md:right-0 -z-10"
         />
@@ -31,7 +31,7 @@ export default function About() {
       <div className="flex flex-col md:flex-row gap-15 w-full">
         <div className="hidden md:block shrink-0">
           <img
-            src="../../../assets/about_profile.svg"
+            src={`${import.meta.env.BASE_URL}assets/about_profile.svg`}
             alt=""
             className="w-[300px] rounded-[10px]"
           />

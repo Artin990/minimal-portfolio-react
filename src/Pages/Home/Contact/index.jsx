@@ -28,7 +28,7 @@ export default function Contact() {
           Get in touch
         </h1>
         <img
-          src="../../../assets/theme_pattern.svg"
+          src={`${import.meta.env.BASE_URL}assets/theme_pattern.svg`}
           alt=""
           className="w-[100px] md:w-[160px] absolute bottom-0 -right-10 md:right-0 -z-10"
         />
@@ -48,7 +48,7 @@ export default function Contact() {
           <div className="flex flex-col gap-6 text-[#d8d8d8] text-lg md:text-[22px]">
             <div className="flex items-center gap-3 md:gap-4.5">
               <img
-                src="../../../assets/mail_icon.svg"
+                src={`${import.meta.env.BASE_URL}assets/mail_icon.svg`}
                 alt=""
                 className="w-5 md:w-[25px]"
               />
@@ -56,7 +56,7 @@ export default function Contact() {
             </div>
             <div className="flex items-center gap-3 md:gap-4.5">
               <img
-                src="../../../assets/call_icon.svg"
+                src={`${import.meta.env.BASE_URL}assets/call_icon.svg`}
                 alt=""
                 className="w-5 md:w-[25px]"
               />
@@ -64,7 +64,7 @@ export default function Contact() {
             </div>
             <div className="flex items-center gap-3 md:gap-4.5">
               <img
-                src="../../../assets/location_icon.svg"
+                src={`${import.meta.env.BASE_URL}assets/location_icon.svg`}
                 alt=""
                 className="w-5 md:w-[25px]"
               />

@@ -42,7 +42,7 @@ export default function Services() {
           My Services
         </h1>
         <img
-          src="../../../assets/theme_pattern.svg"
+          src={`${import.meta.env.BASE_URL}assets/theme_pattern.svg`}
           alt=""
           className="w-[100px] md:w-[160px] absolute bottom-0 -right-10 md:right-0 -z-10"
         />
@@ -63,7 +63,7 @@ export default function Services() {
             </p>
             <div className="flex gap-2.5 items-center mt-5">
               <p>Read More</p>
-              <img src="../../../assets/arrow_icon.svg" alt="" className="w-5" />
+              <img src={`${import.meta.env.BASE_URL}assets/arrow_icon.svg`} alt="" className="w-5" />
             </div>
           </div>
         ))}

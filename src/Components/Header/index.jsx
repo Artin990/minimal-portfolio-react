@@ -15,7 +15,7 @@ export default function Header() {
   return (
     <header className="flex items-center justify-between my-5 mx-[6%] md:mx-[10%] relative">
       <a href="#home">
-        <img src="../../assets/logo.svg" alt="" className="w-[100px]" />
+        <img src={`${import.meta.env.BASE_URL}assets/logo.svg`} alt="" className="w-[100px]" />
       </a>
 
       <button
@@ -24,7 +24,7 @@ export default function Header() {
         aria-label="Open menu"
         className="md:hidden bg-transparent border-0 cursor-pointer"
       >
-        <img src="../../assets/menu_open.svg" alt="" className="w-[30px]" />
+        <img src={`${import.meta.env.BASE_URL}assets/menu_open.svg`} alt="" className="w-[30px]" />
       </button>
 
       <ul
@@ -38,7 +38,7 @@ export default function Header() {
           aria-label="Close menu"
           className="md:hidden absolute top-[30px] right-[7%] bg-transparent border-0 cursor-pointer"
         >
-          <img src="../../assets/menu_close.svg" alt="" className="w-[30px]" />
+          <img src={`${import.meta.env.BASE_URL}assets/menu_close.svg`} alt="" className="w-[30px]" />
         </button>
 
         {navItems.map((item) => (
@@ -58,7 +58,7 @@ export default function Header() {
             </a>
             {menu === item.id && (
               <img
-                src="../../assets/nav_underline.svg"
+                src={`${import.meta.env.BASE_URL}assets/nav_underline.svg`}
                 alt=""
                 className="flex mx-auto max-md:my-auto"
               />
